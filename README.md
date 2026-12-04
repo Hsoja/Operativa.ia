@@ -83,7 +83,7 @@ docs/             Security model, onboarding guide, architecture, screenshots
    ```bash
    cd backend
    python3.13 -m venv .venv && source .venv/bin/activate
-   pip install -r requirements-dev.txt
+   pip install -c requirements.lock -r requirements-dev.txt
    python -m app.cli create-tenant --slug operativa --name "Operativa.ia"      # used by the website
    python -m app.cli create-tenant --slug clinica-sol --name "Clínica Sol" --template dental \
        --location "100 Example Rd, Waterloo, ON"

@@ -269,3 +269,11 @@ Cubre autenticación (V2), sesiones (V3), control de acceso (V4), validación (V
 ## Sobre los commits
 
 El encargo pedía un commit por punto. Los puntos dependen entre sí, así que se agruparon en commits por hito, con los números indicados en cada mensaje. El commit `45c063a` también incluye el login, las sesiones, CSRF y la CLI, aunque su mensaje no lo diga; el commit siguiente lo aclara.
+
+## 2026-12-04 · Reproducible installs
+
+| ID | Severity | File | Fix | Status |
+| --- | --- | --- | --- | --- |
+| DEP-LOCK | Medium (availability) | `security.yml`, `render.yaml`, `README.md` | Install the versions pinned in `requirements.lock` | Fixed in this pull request |
+
+Without the lock, a fresh install failed 310 tests (HTTP 500); with it, 501 passed and 3 were skipped. A Render deploy was not run (not verified).
