@@ -15,7 +15,7 @@ services:
     rootDir: backend
     plan: free
     region: oregon
-    buildCommand: pip install -r requirements.txt
+    buildCommand: pip install -r requirements.lock
     # --no-server-header: no anuncia la versión de Uvicorn. Health check real: consulta la base.
     startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --no-server-header
     healthCheckPath: /health
