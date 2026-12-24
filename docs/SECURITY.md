@@ -1,6 +1,6 @@
 # Seguridad de Operativa.ia
 
-Proceso y controles del prototipo. El estado de cada punto de la lista está en [SECURITY_REPORT.md](../SECURITY_REPORT.md).
+Proceso y controles del prototipo. El estado detallado de cada punto se guarda en privado.
 
 ## Modelo de amenazas
 
@@ -90,7 +90,7 @@ Trata como comprometidos el cliente OAuth de Google y su token compartidos antes
 2. **Cerrar accesos:** rota las llaves con la sección anterior. Para sacar a un administrador, usa `python -m app.cli reset-password --username USUARIO`, que invalida sus sesiones.
 3. **Investigar:** busca en `backend/logs/security.jsonl` por `event` y `request_id`. Los usuarios y las IP aparecen seudonimizados, y `IP_HASH_SALT` permite correlacionarlos entre reinicios.
 4. **Limpiar Git si hubo una fuga:** usa `git filter-repo` o BFG solo con una decisión explícita, porque reescribe el historial. Rota las llaves de todos modos.
-5. **Cerrar:** añade una prueba que reproduzca el problema y anótalo en `SECURITY_REPORT.md`.
+5. **Cerrar:** añade una prueba que reproduzca el problema y anótalo en las notas privadas.
 
 ## Demo pública de portafolio (GitHub Pages + Render)
 
