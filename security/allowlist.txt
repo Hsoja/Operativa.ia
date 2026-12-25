@@ -1,0 +1,6 @@
+# ruta|regla|motivo  (solo la regla generic-secret se puede silenciar; el motivo es obligatorio)
+backend/tests/test_auth.py|generic-secret|contraseñas y tokens falsos de prueba
+backend/tests/test_booking.py|generic-secret|contraseñas y tokens falsos de prueba
+backend/tests/test_panel.py|generic-secret|contraseñas y tokens falsos de prueba
+backend/tests/test_tenancy.py|generic-secret|contraseñas y tokens falsos de prueba
+backend/tests/test_whatsapp.py|generic-secret|contraseñas y tokens falsos de prueba

@@ -20,7 +20,11 @@ jobs:
           python-version: "3.13"
       - run: pip install -r requirements-dev.txt
       - run: python -m pytest -q
+      # API (lo que se despliega): sin excepciones.
       - run: pip-audit -r requirements.lock
+      # Panel local: excepción en security/exceptions.json (Pillow CVE-2026-137940, vence 2027-01-09).
+      # Al vencer, la puerta (job gate) falla; actualizar Pillow y quitar este --ignore-vuln.
+      - run: pip-audit -r requirements-panel.lock --ignore-vuln CVE-2026-137940
       - run: bandit -q -r app ../frontend/app.py --severity-level medium
       - run: bash ../scripts/scan_exposed_files.sh
 
