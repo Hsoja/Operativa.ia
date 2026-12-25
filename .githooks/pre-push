@@ -1,0 +1,3 @@
+#!/bin/sh
+# Corre la puerta completa antes de que nada salga de la computadora.
+python3 -I security/gate.py --local || { echo "Push bloqueado por la puerta de seguridad."; exit 1; }

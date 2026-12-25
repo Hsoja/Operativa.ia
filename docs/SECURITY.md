@@ -120,3 +120,9 @@ de la API, con un modelo de confianza distinto al de `deploy/Caddyfile`:
 - **Recuperación de contraseña por web:** enlace de un solo uso, aleatorio, guardado como hash, con 15 minutos de validez, respuesta genérica y límite de peticiones. Requiere un sistema de correo.
 - **Doble factor (MFA)** para administradores.
 - **Roadmap:** migración a PostgreSQL con Row Level Security como segunda barrera del multi-tenant, y contenedores.
+
+## Security log
+
+Bitácora de seguridad: privada
+
+The log is private. Report vulnerabilities through a private GitHub security advisory.

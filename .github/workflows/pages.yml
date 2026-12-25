@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: pages
@@ -24,6 +24,9 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    # Solo este job escribe: publica en la rama gh-pages.
+    permissions:
+      contents: write
     defaults:
       run:
         working-directory: frontend
