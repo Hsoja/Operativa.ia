@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "regla": "Dependencias sin avisos (pip-audit) en el panel local",
+    "motivo": "pillow 13.0.0 tiene CVE-2026-137940 y no hay versión corregida (13.1.0 esperada el 2027-01-02); Pillow solo llega por Streamlit, que usa el panel local",
+    "riesgo": "Medio: el panel corre solo en la computadora o por túnel SSH; la API de producción ya no instala Pillow",
+    "aprobo": "Katherine (chat, 2026-12-25)",
+    "vence": "2027-01-09"
+  }
+]

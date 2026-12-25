@@ -1,0 +1,3 @@
+# Panel de administración (Streamlit). Corre solo en la computadora o por túnel SSH; no se instala en producción.
+-r requirements.txt
+streamlit==1.66.1

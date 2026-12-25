@@ -50,7 +50,8 @@ python -m pytest -q
 ```
 
 ```bash
-pip-audit -r requirements.lock
+pip-audit -r requirements.lock          # API: sin excepciones
+pip-audit -r requirements-panel.lock --ignore-vuln CVE-2026-137940   # panel: excepción hasta 2027-01-09
 ```
 
 ```bash
